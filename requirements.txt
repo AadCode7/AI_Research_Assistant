@@ -1,0 +1,13 @@
+requests 
+beautifulsoup4 
+pandas 
+numpy 
+sentence-transformers 
+langchain 
+faiss-cpu 
+chromadb 
+openai 
+streamlit 
+tqdm
+PyMuPDF
+streamlit

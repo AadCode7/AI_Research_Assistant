@@ -1,0 +1,555 @@
+[
+  {
+    "title": "LARM: A Large Articulated-Object Reconstruction Model",
+    "authors": [],
+    "summary": "Modeling 3D articulated objects with realistic geometry, textures, and kinematics is essential for a wide range of applications. However, existing optimization-based reconstruction methods often require dense multi-view inputs and expensive per-instance optimization, limiting their scalability. Recent feedforward approaches offer faster alternatives but frequently produce coarse geometry, lack texture reconstruction, and rely on brittle, complex multi-stage pipelines. We introduce LARM, a unified feedforward framework that reconstructs 3D articulated objects from sparse-view images by jointly recovering detailed geometry, realistic textures, and accurate joint structures. LARM extends LVSM a recent novel view synthesis (NVS) approach for static 3D objects into the articulated setting by jointly reasoning over camera pose and articulation variation using a transformer-based architecture, enabling scalable and accurate novel view synthesis. In addition, LARM generates auxiliary outputs such as depth maps and part masks to facilitate explicit 3D mesh extraction and joint estimation. Our pipeline eliminates the need for dense supervision and supports high-fidelity reconstruction across diverse object categories. Extensive experiments demonstrate that LARM outperforms state-of-the-art methods in both novel view and state synthesis as well as 3D articulated object reconstruction, generating high-quality meshes that closely adhere to the input images. project page: https://sylviayuan-sy.github.io/larm-site/",
+    "published_date": "2025-11-14T18:55:27Z",
+    "updated_date": "2025-11-14T18:55:27Z",
+    "url": "http://arxiv.org/abs/2511.11563v1",
+    "arxiv_id": "2511.11563v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11563v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11563v1.pdf"
+  },
+  {
+    "title": "PRBench: Large-Scale Expert Rubrics for Evaluating High-Stakes Professional Reasoning",
+    "authors": [],
+    "summary": "Frontier model progress is often measured by academic benchmarks, which offer a limited view of performance in real-world professional contexts. Existing evaluations often fail to assess open-ended, economically consequential tasks in high-stakes domains like Legal and Finance, where practical returns are paramount. To address this, we introduce Professional Reasoning Bench (PRBench), a realistic, open-ended, and difficult benchmark of real-world problems in Finance and Law. We open-source its 1,100 expert-authored tasks and 19,356 expert-curated criteria, making it, to our knowledge, the largest public, rubric-based benchmark for both legal and finance domains. We recruit 182 qualified professionals, holding JDs, CFAs, or 6+ years of experience, who contributed tasks inspired by their actual workflows. This process yields significant diversity, with tasks spanning 114 countries and 47 US jurisdictions. Our expert-curated rubrics are validated through a rigorous quality pipeline, including independent expert validation. Subsequent evaluation of 20 leading models reveals substantial room for improvement, with top scores of only 0.39 (Finance) and 0.37 (Legal) on our Hard subsets. We further catalog associated economic impacts of the prompts and analyze performance using human-annotated rubric categories. Our analysis shows that models with similar overall scores can diverge significantly on specific capabilities. Common failure modes include inaccurate judgments, a lack of process transparency and incomplete reasoning, highlighting critical gaps in their reliability for professional adoption.",
+    "published_date": "2025-11-14T18:55:12Z",
+    "updated_date": "2025-11-14T18:55:12Z",
+    "url": "http://arxiv.org/abs/2511.11562v1",
+    "arxiv_id": "2511.11562v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11562v1.pdf",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.CY"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11562v1.pdf"
+  },
+  {
+    "title": "Sat2RealCity: Geometry-Aware and Appearance-Controllable 3D Urban Generation from Satellite Imagery",
+    "authors": [],
+    "summary": "Recent advances in generative modeling have substantially enhanced 3D urban generation, enabling applications in digital twins, virtual cities, and large-scale simulations. However, existing methods face two key challenges: (1) the need for large-scale 3D city assets for supervised training, which are difficult and costly to obtain, and (2) reliance on semantic or height maps, which are used exclusively for generating buildings in virtual worlds and lack connection to real-world appearance, limiting the realism and generalizability of generated cities. To address these limitations, we propose Sat2RealCity, a geometry-aware and appearance-controllable framework for 3D urban generation from real-world satellite imagery. Unlike previous city-level generation methods, Sat2RealCity builds generation upon individual building entities, enabling the use of rich priors and pretrained knowledge from 3D object generation while substantially reducing dependence on large-scale 3D city assets. Specifically, (1) we introduce the OSM-based spatial priors strategy to achieve interpretable geometric generation from spatial topology to building instances; (2) we design an appearance-guided controllable modeling mechanism for fine-grained appearance realism and style control; and (3) we construct an MLLM-powered semantic-guided generation pipeline, bridging semantic interpretation and geometric reconstruction. Extensive quantitative and qualitative experiments demonstrate that Sat2RealCity significantly surpasses existing baselines in structural consistency and appearance realism, establishing a strong foundation for real-world aligned 3D urban content creation. The code will be released soon.",
+    "published_date": "2025-11-14T16:42:03Z",
+    "updated_date": "2025-11-14T16:42:03Z",
+    "url": "http://arxiv.org/abs/2511.11470v1",
+    "arxiv_id": "2511.11470v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11470v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11470v1.pdf"
+  },
+  {
+    "title": "Translation-Symmetric Market: Enabling Incentive Compatibility For DER Aggregation",
+    "authors": [],
+    "summary": "Virtual power plants (VPPs) are indispensable for coordinating the rapidly growing portfolios of distributed energy resources (DERs) and enabling them to deliver multiple services into higher-level electricity markets. However, the profit allocation procedures that govern VPP participants become increasingly challenging to keep incentive-compatible due to the enlarged DER market power within each VPP, compared to directly bidding into the wholesale market. In this paper, we formulate both the VPP's market participation and its internal operation and profit allocation as consistent market-clearing processes. Building on this unified view, we propose the concept of a translation-symmetric market (TSM) framework, in which market-clearing models maintain identical structural forms across all hierarchical levels. We prove that translation symmetry induces an inductive property: once incentive compatibility holds at one level, it propagates downward to the internal settlements between the VPP and its constituent DERs. TSM also preserves service prices across levels, ensuring competitive conditions and enabling transparent valuation of resource contributions. Theoretical analysis and case studies illustrate how TSM secures incentive-compatible profit allocation in aggregating DERs to provide multiple services.",
+    "published_date": "2025-11-14T16:23:12Z",
+    "updated_date": "2025-11-14T16:23:12Z",
+    "url": "http://arxiv.org/abs/2511.11453v1",
+    "arxiv_id": "2511.11453v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11453v1.pdf",
+    "primary_category": "eess.SY",
+    "categories": [
+      "eess.SY"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11453v1.pdf"
+  },
+  {
+    "title": "Double virtual QCD corrections to $t\\bar{t}+$jet production at the LHC",
+    "authors": [],
+    "summary": "We present a leading colour computation of the double virtual contributions to top-quark pair production in association with a jet at a hadron collider at next-to-next-to-leading order in QCD. The finite remainders of the two-loop amplitudes, after subtraction of infrared and ultraviolet divergences, are extracted analytically from evaluations over finite fields by using a (potentially) overcomplete basis of special functions defined through their differential equations. We construct the colour- and spin-summed interference with the tree-level amplitudes and present a \\texttt{C++} library suitable for immediate use in phenomenological studies. We present new techniques for the evaluation of the special functions through direct numerical integration of differential equations which perform well across the full physical phase space.",
+    "published_date": "2025-11-14T15:52:56Z",
+    "updated_date": "2025-11-14T15:52:56Z",
+    "url": "http://arxiv.org/abs/2511.11424v1",
+    "arxiv_id": "2511.11424v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11424v1.pdf",
+    "primary_category": "hep-ph",
+    "categories": [
+      "hep-ph"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11424v1.pdf"
+  },
+  {
+    "title": "BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning",
+    "authors": [],
+    "summary": "Class-Incremental Learning (CIL) aims to continually learn new categories without forgetting previously acquired knowledge. Vision-language models such as CLIP offer strong transferable representations via multi-modal supervision, making them promising for CIL. However, applying CLIP to CIL poses two major challenges: (1) adapting to downstream tasks often requires additional learnable modules, increasing model complexity and susceptibility to forgetting; and (2) while multi-modal representations offer complementary strengths, existing methods have yet to fully realize their potential in effectively integrating visual and textual modalities. To address these issues, we propose BOFA (Bridge-layer Orthogonal Fusion for Adaptation), a novel framework for CIL. BOFA confines all model adaptation exclusively to CLIP's existing cross-modal bridge-layer, thereby adding no extra parameters or inference cost. To prevent forgetting within this layer, it leverages Orthogonal Low-Rank Fusion, a mechanism that constrains parameter updates to a low-rank ``safe subspace\" mathematically constructed to be orthogonal to past task features. This ensures stable knowledge accumulation without data replay. Furthermore, BOFA employs a cross-modal hybrid prototype that synergizes stable textual prototypes with visual counterparts derived from our stably adapted bridge-layer, enhancing classification performance. Extensive experiments on standard benchmarks show that BOFA achieves superior accuracy and efficiency compared to existing methods.",
+    "published_date": "2025-11-14T15:51:40Z",
+    "updated_date": "2025-11-14T15:51:40Z",
+    "url": "http://arxiv.org/abs/2511.11421v1",
+    "arxiv_id": "2511.11421v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11421v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11421v1.pdf"
+  },
+  {
+    "title": "Invariance Properties of Davydov-Yetter Cohomology",
+    "authors": [],
+    "summary": "Davydov-Yetter (DY) cohomology is a cohomology theory for linear semigroupal (i.e.~monoidal but not necessarily categories and functors, measuring deformations of their coherence isomorphisms. We show that DY cohomology is invariant under freely adjoining a unit object, and under adjoining colimits. This implies that constructions such as Ind-completion and monoidal abelian envelope do not change the cohomology.",
+    "published_date": "2025-11-14T15:15:49Z",
+    "updated_date": "2025-11-14T15:15:49Z",
+    "url": "http://arxiv.org/abs/2511.11387v1",
+    "arxiv_id": "2511.11387v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11387v1.pdf",
+    "primary_category": "math.CT",
+    "categories": [
+      "math.CT"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11387v1.pdf"
+  },
+  {
+    "title": "Comparative study and critical assessment of phase-field lattice Boltzmann models for laminar and turbulent two-phase flow simulations",
+    "authors": [],
+    "summary": "Phase field lattice Boltzmann (LB) models have undergone continuous development, resulting in multiple variants widely used for simulating multiphase flows. However, direct performance comparisons remain limited, especially for three-dimensional cases. In this study, we present a systematic comparative analysis of several recent and representative phase-field LB models, covering four major categories: conservative Allen-Cahn, nonlocal Allen-Cahn, hybrid Allen-Cahn, and Cahn-Hilliard models. Their accuracy, numerical stability and mass/volume conservation are assessed through a series of canonical two-phase flow problems. Beyond the commonly tested two-dimensional laminar cases, we extend the evaluation to three-dimensional droplet-laden turbulent flows, which expose more critical limitations of the existing models. The results show that while all models perform satisfactorily in two dimensions, they still suffer from substantial droplet volume loss in turbulence, particularly at high Weber numbers. Overall, conservative Allen-Cahn-based LB models exhibit the most favorable balance of numerical stability, accuracy and computational efficiency.",
+    "published_date": "2025-11-14T14:45:46Z",
+    "updated_date": "2025-11-14T14:45:46Z",
+    "url": "http://arxiv.org/abs/2511.11360v1",
+    "arxiv_id": "2511.11360v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11360v1.pdf",
+    "primary_category": "physics.flu-dyn",
+    "categories": [
+      "physics.flu-dyn",
+      "physics.comp-ph"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11360v1.pdf"
+  },
+  {
+    "title": "UFO$^3$: Weaving the Digital Agent Galaxy",
+    "authors": [],
+    "summary": "Large language model (LLM)-powered agents are transforming digital devices from passive tools into proactive intelligent collaborators. However, most existing frameworks remain confined to a single OS or device, making cross-device workflows brittle and largely manual. We present UFO$^3$, a system that unifies heterogeneous endpoints, desktops, servers, mobile devices, and edge, into a single orchestration fabric. UFO$^3$ models each user request as a mutable TaskConstellation: a distributed DAG of atomic subtasks (TaskStars) with explicit control and data dependencies (TaskStarLines). The TaskConstellation continuously evolves as results stream in from distributed devices, enabling asynchronous execution, adaptive recovery, and dynamic optimization. A Constellation Orchestrator} executes tasks safely and asynchronously while applying dynamic DAG updates, and the Agent Interaction Protocol (AIP) provides persistent, low-latency channels for reliable task dispatch and result streaming. These designs dissolve the traditional boundaries between devices and platforms, allowing agents to collaborate seamlessly and amplify their collective intelligence. We evaluate UFO$^3$ on NebulaBench, a benchmark of 55 cross-device tasks across 5 machines and 10 categories. UFO$^3$ achieves 83.3% subtask completion, 70.9% task success, exposes parallelism with an average width of 1.72, and reduces end-to-end latency by 31% relative to a sequential baseline. Fault-injection experiments demonstrate graceful degradation and recovery under transient and permanent agent failures. These results show that UFO$^3$ achieves accurate, efficient, and resilient task orchestration across heterogeneous devices, uniting isolated agents into a coherent, adaptive computing fabric that extends across the landscape of ubiquitous computing.",
+    "published_date": "2025-11-14T14:05:31Z",
+    "updated_date": "2025-11-14T14:05:31Z",
+    "url": "http://arxiv.org/abs/2511.11332v1",
+    "arxiv_id": "2511.11332v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11332v1.pdf",
+    "primary_category": "cs.DC",
+    "categories": [
+      "cs.DC",
+      "cs.MA"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.11332v1.pdf"
+  },
+  {
+    "title": "Prompt Engineering vs. Fine-Tuning for LLM-Based Vulnerability Detection in Solana and Algorand Smart Contracts",
+    "authors": [],
+    "summary": "Smart contracts have emerged as key components within decentralized environments, enabling the automation of transactions through self-executing programs. While these innovations offer significant advantages, they also present potential drawbacks if the smart contract code is not carefully designed and implemented. This paper investigates the capability of large language models (LLMs) to detect OWASP-inspired vulnerabilities in smart contracts beyond the Ethereum Virtual Machine (EVM) ecosystem, focusing specifically on Solana and Algorand. Given the lack of labeled datasets for non-EVM platforms, we design a synthetic dataset of annotated smart contract snippets in Rust (for Solana) and PyTeal (for Algorand), structured around a vulnerability taxonomy derived from OWASP. We evaluate LLMs under three configurations: prompt engineering, fine-tuning, and a hybrid of both, comparing their performance on different vulnerability categories. Experimental results show that prompt engineering achieves general robustness, while fine-tuning improves precision and recall on less semantically rich languages such as TEAL. Additionally, we analyze how the architectural differences of Solana and Algorand influence the manifestation and detectability of vulnerabilities, offering platform-specific mappings that highlight limitations in existing security tooling. Our findings suggest that LLM-based approaches are viable for static vulnerability detection in smart contracts, provided domain-specific data and categorization are integrated into training pipelines.",
+    "published_date": "2025-11-14T12:50:36Z",
+    "updated_date": "2025-11-14T12:50:36Z",
+    "url": "http://arxiv.org/abs/2511.11250v1",
+    "arxiv_id": "2511.11250v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.11250v1.pdf",
+    "primary_category": "cs.CR",
+    "categories": [
+      "cs.CR"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "title": "Carousel: A High-Resolution Dataset for Multi-Target Automatic Image Cropping",
+    "authors": [],
+    "summary": "Automatic image cropping is a method for maximizing the human-perceived quality of cropped regions in photographs. Although several works have proposed techniques for producing singular crops, little work has addressed the problem of producing multiple, distinct crops with aesthetic appeal. In this paper, we motivate the problem with a discussion on modern social media applications, introduce a dataset of 277 relevant images and human labels, and evaluate the efficacy of several single-crop models with an image partitioning algorithm as a pre-processing step. The dataset is available at https://github.com/RafeLoya/carousel.",
+    "published_date": "2025-11-06T18:59:52Z",
+    "updated_date": "2025-11-06T18:59:52Z",
+    "url": "http://arxiv.org/abs/2511.04680v1",
+    "arxiv_id": "2511.04680v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04680v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04680v1.pdf"
+  },
+  {
+    "title": "GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction",
+    "authors": [],
+    "summary": "Humanoid robots are expected to operate in human-centered environments where safe and natural physical interaction is essential. However, most recent reinforcement learning (RL) policies emphasize rigid tracking and suppress external forces. Existing impedance-augmented approaches are typically restricted to base or end-effector control and focus on resisting extreme forces rather than enabling compliance. We introduce GentleHumanoid, a framework that integrates impedance control into a whole-body motion tracking policy to achieve upper-body compliance. At its core is a unified spring-based formulation that models both resistive contacts (restoring forces when pressing against surfaces) and guiding contacts (pushes or pulls sampled from human motion data). This formulation ensures kinematically consistent forces across the shoulder, elbow, and wrist, while exposing the policy to diverse interaction scenarios. Safety is further supported through task-adjustable force thresholds. We evaluate our approach in both simulation and on the Unitree G1 humanoid across tasks requiring different levels of compliance, including gentle hugging, sit-to-stand assistance, and safe object manipulation. Compared to baselines, our policy consistently reduces peak contact forces while maintaining task success, resulting in smoother and more natural interactions. These results highlight a step toward humanoid robots that can safely and effectively collaborate with humans and handle objects in real-world environments.",
+    "published_date": "2025-11-06T18:59:33Z",
+    "updated_date": "2025-11-06T18:59:33Z",
+    "url": "http://arxiv.org/abs/2511.04679v1",
+    "arxiv_id": "2511.04679v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04679v1.pdf",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.HC"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04679v1.pdf"
+  },
+  {
+    "title": "Tracking and Understanding Object Transformations",
+    "authors": [],
+    "summary": "Real-world objects frequently undergo state transformations. From an apple being cut into pieces to a butterfly emerging from its cocoon, tracking through these changes is important for understanding real-world objects and dynamics. However, existing methods often lose track of the target object after transformation, due to significant changes in object appearance. To address this limitation, we introduce the task of Track Any State: tracking objects through transformations while detecting and describing state changes, accompanied by a new benchmark dataset, VOST-TAS. To tackle this problem, we present TubeletGraph, a zero-shot system that recovers missing objects after transformation and maps out how object states are evolving over time. TubeletGraph first identifies potentially overlooked tracks, and determines whether they should be integrated based on semantic and proximity priors. Then, it reasons about the added tracks and generates a state graph describing each observed transformation. TubeletGraph achieves state-of-the-art tracking performance under transformations, while demonstrating deeper understanding of object transformations and promising capabilities in temporal grounding and semantic reasoning for complex object transformations. Code, additional results, and the benchmark dataset are available at https://tubelet-graph.github.io.",
+    "published_date": "2025-11-06T18:59:30Z",
+    "updated_date": "2025-11-06T18:59:30Z",
+    "url": "http://arxiv.org/abs/2511.04678v1",
+    "arxiv_id": "2511.04678v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04678v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04678v1.pdf"
+  },
+  {
+    "title": "InfinityStar: Unified Spacetime AutoRegressive Modeling for Visual Generation",
+    "authors": [],
+    "summary": "We introduce InfinityStar, a unified spacetime autoregressive framework for high-resolution image and dynamic video synthesis. Building on the recent success of autoregressive modeling in both vision and language, our purely discrete approach jointly captures spatial and temporal dependencies within a single architecture. This unified design naturally supports a variety of generation tasks such as text-to-image, text-to-video, image-to-video, and long interactive video synthesis via straightforward temporal autoregression. Extensive experiments demonstrate that InfinityStar scores 83.74 on VBench, outperforming all autoregressive models by large margins, even surpassing some diffusion competitors like HunyuanVideo. Without extra optimizations, our model generates a 5s, 720p video approximately 10x faster than leading diffusion-based methods. To our knowledge, InfinityStar is the first discrete autoregressive video generator capable of producing industrial level 720p videos. We release all code and models to foster further research in efficient, high-quality video generation.",
+    "published_date": "2025-11-06T18:58:03Z",
+    "updated_date": "2025-11-06T18:58:03Z",
+    "url": "http://arxiv.org/abs/2511.04675v1",
+    "arxiv_id": "2511.04675v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04675v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04675v1.pdf"
+  },
+  {
+    "title": "X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human Demonstrations",
+    "authors": [],
+    "summary": "Human videos can be recorded quickly and at scale, making them an appealing source of training data for robot learning. However, humans and robots differ fundamentally in embodiment, resulting in mismatched action execution. Direct kinematic retargeting of human hand motion can therefore produce actions that are physically infeasible for robots. Despite these low-level differences, human demonstrations provide valuable motion cues about how to manipulate and interact with objects. Our key idea is to exploit the forward diffusion process: as noise is added to actions, low-level execution differences fade while high-level task guidance is preserved. We present X-Diffusion, a principled framework for training diffusion policies that maximally leverages human data without learning dynamically infeasible motions. X-Diffusion first trains a classifier to predict whether a noisy action is executed by a human or robot. Then, a human action is incorporated into policy training only after adding sufficient noise such that the classifier cannot discern its embodiment. Actions consistent with robot execution supervise fine-grained denoising at low noise levels, while mismatched human actions provide only coarse guidance at higher noise levels. Our experiments show that naive co-training under execution mismatches degrades policy performance, while X-Diffusion consistently improves it. Across five manipulation tasks, X-Diffusion achieves a 16% higher average success rate than the best baseline. The project website is available at https://portal-cornell.github.io/X-Diffusion/.",
+    "published_date": "2025-11-06T18:56:30Z",
+    "updated_date": "2025-11-06T18:56:30Z",
+    "url": "http://arxiv.org/abs/2511.04671v1",
+    "arxiv_id": "2511.04671v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04671v1.pdf",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs_test\\2511.04671v1.pdf"
+  },
+  {
+    "title": "Cambrian-S: Towards Spatial Supersensing in Video",
+    "authors": [],
+    "summary": "We argue that progress in true multimodal intelligence calls for a shift from reactive, task-driven systems and brute-force long context towards a broader paradigm of supersensing. We frame spatial supersensing as four stages beyond linguistic-only understanding: semantic perception (naming what is seen), streaming event cognition (maintaining memory across continuous experiences), implicit 3D spatial cognition (inferring the world behind pixels), and predictive world modeling (creating internal models that filter and organize information). Current benchmarks largely test only the early stages, offering narrow coverage of spatial cognition and rarely challenging models in ways that require true world modeling. To drive progress in spatial supersensing, we present VSI-SUPER, a two-part benchmark: VSR (long-horizon visual spatial recall) and VSC (continual visual spatial counting). These tasks require arbitrarily long video inputs yet are resistant to brute-force context expansion. We then test data scaling limits by curating VSI-590K and training Cambrian-S, achieving +30% absolute improvement on VSI-Bench without sacrificing general capabilities. Yet performance on VSI-SUPER remains limited, indicating that scale alone is insufficient for spatial supersensing. We propose predictive sensing as a path forward, presenting a proof-of-concept in which a self-supervised next-latent-frame predictor leverages surprise (prediction error) to drive memory and event segmentation. On VSI-SUPER, this approach substantially outperforms leading proprietary baselines, showing that spatial supersensing requires models that not only see but also anticipate, select, and organize experience.",
+    "published_date": "2025-11-06T18:55:17Z",
+    "updated_date": "2025-11-06T18:55:17Z",
+    "url": "http://arxiv.org/abs/2511.04670v1",
+    "arxiv_id": "2511.04670v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04670v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04670v1.pdf"
+  },
+  {
+    "title": "SIMS-V: Simulated Instruction-Tuning for Spatial Video Understanding",
+    "authors": [],
+    "summary": "Despite impressive high-level video comprehension, multimodal language models struggle with spatial reasoning across time and space. While current spatial training approaches rely on real-world video data, obtaining diverse footage with precise spatial annotations remains a bottleneck. To alleviate this bottleneck, we present SIMS-V -- a systematic data-generation framework that leverages the privileged information of 3D simulators to create spatially-rich video training data for multimodal language models. Using this framework, we investigate which properties of simulated data drive effective real-world transfer through systematic ablations of question types, mixes, and scales. We identify a minimal set of three question categories (metric measurement, perspective-dependent reasoning, and temporal tracking) that prove most effective for developing transferable spatial intelligence, outperforming comprehensive coverage despite using fewer question types. These insights enable highly efficient training: our 7B-parameter video LLM fine-tuned on just 25K simulated examples outperforms the larger 72B baseline and achieves competitive performance with proprietary models on rigorous real-world spatial reasoning benchmarks. Our approach demonstrates robust generalization, maintaining performance on general video understanding while showing substantial improvements on embodied and real-world spatial tasks.",
+    "published_date": "2025-11-06T18:53:31Z",
+    "updated_date": "2025-11-06T18:53:31Z",
+    "url": "http://arxiv.org/abs/2511.04668v1",
+    "arxiv_id": "2511.04668v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04668v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04668v1.pdf"
+  },
+  {
+    "title": "Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions",
+    "authors": [],
+    "summary": "Robotic manipulation policies are advancing rapidly, but their direct evaluation in the real world remains costly, time-consuming, and difficult to reproduce, particularly for tasks involving deformable objects. Simulation provides a scalable and systematic alternative, yet existing simulators often fail to capture the coupled visual and physical complexity of soft-body interactions. We present a real-to-sim policy evaluation framework that constructs soft-body digital twins from real-world videos and renders robots, objects, and environments with photorealistic fidelity using 3D Gaussian Splatting. We validate our approach on representative deformable manipulation tasks, including plush toy packing, rope routing, and T-block pushing, demonstrating that simulated rollouts correlate strongly with real-world execution performance and reveal key behavioral patterns of learned policies. Our results suggest that combining physics-informed reconstruction with high-quality rendering enables reproducible, scalable, and accurate evaluation of robotic manipulation policies. Website: https://real2sim-eval.github.io/",
+    "published_date": "2025-11-06T18:52:08Z",
+    "updated_date": "2025-11-06T18:52:08Z",
+    "url": "http://arxiv.org/abs/2511.04665v1",
+    "arxiv_id": "2511.04665v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04665v1.pdf",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04665v1.pdf"
+  },
+  {
+    "title": "VeriCoT: Neuro-symbolic Chain-of-Thought Validation via Logical Consistency Checks",
+    "authors": [],
+    "summary": "LLMs can perform multi-step reasoning through Chain-of-Thought (CoT), but they cannot reliably verify their own logic. Even when they reach correct answers, the underlying reasoning may be flawed, undermining trust in high-stakes scenarios. To mitigate this issue, we introduce VeriCoT, a neuro-symbolic method that extracts and verifies formal logical arguments from CoT reasoning. VeriCoT formalizes each CoT reasoning step into first-order logic and identifies premises that ground the argument in source context, commonsense knowledge, or prior reasoning steps. The symbolic representation enables automated solvers to verify logical validity while the NL premises allow humans and systems to identify ungrounded or fallacious reasoning steps. Experiments on the ProofWriter, LegalBench, and BioASQ datasets show VeriCoT effectively identifies flawed reasoning, and serves as a strong predictor of final answer correctness. We also leverage VeriCoT's verification signal for (1) inference-time self-reflection, (2) supervised fine-tuning (SFT) on VeriCoT-distilled datasets and (3) preference fine-tuning (PFT) with direct preference optimization (DPO) using verification-based pairwise rewards, further improving reasoning validity and accuracy.",
+    "published_date": "2025-11-06T18:50:08Z",
+    "updated_date": "2025-11-06T18:50:08Z",
+    "url": "http://arxiv.org/abs/2511.04662v1",
+    "arxiv_id": "2511.04662v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04662v1.pdf",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs_test\\2511.04662v1.pdf"
+  },
+  {
+    "title": "Benchmark Designers Should \"Train on the Test Set\" to Expose Exploitable Non-Visual Shortcuts",
+    "authors": [],
+    "summary": "Robust benchmarks are crucial for evaluating Multimodal Large Language Models (MLLMs). Yet we find that models can ace many multimodal benchmarks without strong visual understanding, instead exploiting biases, linguistic priors, and superficial patterns. This is especially problematic for vision-centric benchmarks that are meant to require visual inputs. We adopt a diagnostic principle for benchmark design: if a benchmark can be gamed, it will be. Designers should therefore try to ``game'' their own benchmarks first, using diagnostic and debiasing procedures to systematically identify and mitigate non-visual biases. Effective diagnosis requires directly ``training on the test set'' -- probing the released test set for its intrinsic, exploitable patterns. We operationalize this standard with two components. First, we diagnose benchmark susceptibility using a ``Test-set Stress-Test'' (TsT) methodology. Our primary diagnostic tool involves fine-tuning a powerful Large Language Model via $k$-fold cross-validation on exclusively the non-visual, textual inputs of the test set to reveal shortcut performance and assign each sample a bias score $s(x)$. We complement this with a lightweight Random Forest-based diagnostic operating on hand-crafted features for fast, interpretable auditing. Second, we debias benchmarks by filtering high-bias samples using an ``Iterative Bias Pruning'' (IBP) procedure. Applying this framework to four benchmarks -- VSI-Bench, CV-Bench, MMMU, and VideoMME -- we uncover pervasive non-visual biases. As a case study, we apply our full framework to create VSI-Bench-Debiased, demonstrating reduced non-visual solvability and a wider vision-blind performance gap than the original.",
+    "published_date": "2025-11-06T18:43:21Z",
+    "updated_date": "2025-11-06T18:43:21Z",
+    "url": "http://arxiv.org/abs/2511.04655v1",
+    "arxiv_id": "2511.04655v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04655v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04655v1.pdf"
+  },
+  {
+    "title": "Polarization-resolved imaging improves eye tracking",
+    "authors": [],
+    "summary": "Polarization-resolved near-infrared imaging adds a useful optical contrast mechanism to eye tracking by measuring the polarization state of light reflected by ocular tissues in addition to its intensity. In this paper we demonstrate how this contrast can be used to enable eye tracking. Specifically, we demonstrate that a polarization-enabled eye tracking (PET) system composed of a polarization--filter--array camera paired with a linearly polarized near-infrared illuminator can reveal trackable features across the sclera and gaze-informative patterns on the cornea, largely absent in intensity-only images. Across a cohort of 346 participants, convolutional neural network based machine learning models trained on data from PET reduced the median 95th-percentile absolute gaze error by 10--16\\% relative to capacity-matched intensity baselines under nominal conditions and in the presence of eyelid occlusions, eye-relief changes, and pupil-size variation. These results link light--tissue polarization effects to practical gains in human--computer interaction and position PET as a simple, robust sensing modality for future wearable devices.",
+    "published_date": "2025-11-06T18:42:09Z",
+    "updated_date": "2025-11-06T18:42:09Z",
+    "url": "http://arxiv.org/abs/2511.04652v1",
+    "arxiv_id": "2511.04652v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04652v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "physics.optics"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\cv\\2511.04652v1.pdf"
+  },
+  {
+    "title": "DR. WELL: Dynamic Reasoning and Learning with Symbolic World Model for Embodied LLM-Based Multi-Agent Collaboration",
+    "authors": [],
+    "summary": "Cooperative multi-agent planning requires agents to make joint decisions with partial information and limited communication. Coordination at the trajectory level often fails, as small deviations in timing or movement cascade into conflicts. Symbolic planning mitigates this challenge by raising the level of abstraction and providing a minimal vocabulary of actions that enable synchronization and collective progress. We present DR. WELL, a decentralized neurosymbolic framework for cooperative multi-agent planning. Cooperation unfolds through a two-phase negotiation protocol: agents first propose candidate roles with reasoning and then commit to a joint allocation under consensus and environment constraints. After commitment, each agent independently generates and executes a symbolic plan for its role without revealing detailed trajectories. Plans are grounded in execution outcomes via a shared world model that encodes the current state and is updated as agents act. By reasoning over symbolic plans rather than raw trajectories, DR. WELL avoids brittle step-level alignment and enables higher-level operations that are reusable, synchronizable, and interpretable. Experiments on cooperative block-push tasks show that agents adapt across episodes, with the dynamic world model capturing reusable patterns and improving task completion rates and efficiency. Experiments on cooperative block-push tasks show that our dynamic world model improves task completion and efficiency through negotiation and self-refinement, trading a time overhead for evolving, more efficient collaboration strategies.",
+    "published_date": "2025-11-06T18:37:18Z",
+    "updated_date": "2025-11-06T18:37:18Z",
+    "url": "http://arxiv.org/abs/2511.04646v1",
+    "arxiv_id": "2511.04646v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04646v1.pdf",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "title": "Addressing divergent representations from causal interventions on neural networks",
+    "authors": [],
+    "summary": "A common approach to mechanistic interpretability is to causally manipulate model representations via targeted interventions in order to understand what those representations encode. Here we ask whether such interventions create out-of-distribution (divergent) representations, and whether this raises concerns about how faithful their resulting explanations are to the target model in its natural state. First, we demonstrate empirically that common causal intervention techniques often do shift internal representations away from the natural distribution of the target model. Then, we provide a theoretical analysis of two classes of such divergences: `harmless' divergences that occur in the null-space of the weights and from covariance within behavioral decision boundaries, and `pernicious' divergences that activate hidden network pathways and cause dormant behavioral changes. Finally, in an effort to mitigate the pernicious cases, we modify the Counterfactual Latent (CL) loss from Grant (2025) that regularizes interventions to remain closer to the natural distributions, reducing the likelihood of harmful divergences while preserving the interpretive power of interventions. Together, these results highlight a path towards more reliable interpretability methods.",
+    "published_date": "2025-11-06T18:32:34Z",
+    "updated_date": "2025-11-06T18:32:34Z",
+    "url": "http://arxiv.org/abs/2511.04638v1",
+    "arxiv_id": "2511.04638v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04638v1.pdf",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs_test\\2511.04638v1.pdf"
+  },
+  {
+    "title": "NovisVQ: A Streaming Convolutional Neural Network for No-Reference Opinion-Unaware Frame Quality Assessment",
+    "authors": [],
+    "summary": "Video quality assessment (VQA) is vital for computer vision tasks, but existing approaches face major limitations: full-reference (FR) metrics require clean reference videos, and most no-reference (NR) models depend on training on costly human opinion labels. Moreover, most opinion-unaware NR methods are image-based, ignoring temporal context critical for video object detection. In this work, we present a scalable, streaming-based VQA model that is both no-reference and opinion-unaware. Our model leverages synthetic degradations of the DAVIS dataset, training a temporal-aware convolutional architecture to predict FR metrics (LPIPS , PSNR, SSIM) directly from degraded video, without references at inference. We show that our streaming approach outperforms our own image-based baseline by generalizing across diverse degradations, underscoring the value of temporal modeling for scalable VQA in real-world vision systems. Additionally, we demonstrate that our model achieves higher correlation with full-reference metrics compared to BRISQUE, a widely-used opinion-aware image quality assessment baseline, validating the effectiveness of our temporal, opinion-unaware approach.",
+    "published_date": "2025-11-06T18:23:55Z",
+    "updated_date": "2025-11-06T18:23:55Z",
+    "url": "http://arxiv.org/abs/2511.04628v1",
+    "arxiv_id": "2511.04628v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04628v1.pdf",
+    "primary_category": "cs.CV",
+    "categories": [
+      "cs.CV"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "title": "Question the Questions: Auditing Representation in Online Deliberative Processes",
+    "authors": [],
+    "summary": "A central feature of many deliberative processes, such as citizens' assemblies and deliberative polls, is the opportunity for participants to engage directly with experts. While participants are typically invited to propose questions for expert panels, only a limited number can be selected due to time constraints. This raises the challenge of how to choose a small set of questions that best represent the interests of all participants. We introduce an auditing framework for measuring the level of representation provided by a slate of questions, based on the social choice concept known as justified representation (JR). We present the first algorithms for auditing JR in the general utility setting, with our most efficient algorithm achieving a runtime of $O(mn\\log n)$, where $n$ is the number of participants and $m$ is the number of proposed questions. We apply our auditing methods to historical deliberations, comparing the representativeness of (a) the actual questions posed to the expert panel (chosen by a moderator), (b) participants' questions chosen via integer linear programming, (c) summary questions generated by large language models (LLMs). Our results highlight both the promise and current limitations of LLMs in supporting deliberative processes. By integrating our methods into an online deliberation platform that has been used for over hundreds of deliberations across more than 50 countries, we make it easy for practitioners to audit and improve representation in future deliberations.",
+    "published_date": "2025-11-06T17:45:12Z",
+    "updated_date": "2025-11-06T17:45:12Z",
+    "url": "http://arxiv.org/abs/2511.04588v1",
+    "arxiv_id": "2511.04588v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04588v1.pdf",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CY"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs_test\\2511.04588v1.pdf"
+  },
+  {
+    "title": "Are We Asking the Right Questions? On Ambiguity in Natural Language Queries for Tabular Data Analysis",
+    "authors": [],
+    "summary": "Natural language interfaces to tabular data must handle ambiguities inherent to queries. Instead of treating ambiguity as a deficiency, we reframe it as a feature of cooperative interaction, where the responsibility of query specification is shared among the user and the system. We develop a principled framework distinguishing cooperative queries, i.e., queries that yield a resolvable interpretation, from uncooperative queries that cannot be resolved. Applying the framework to evaluations for tabular question answering and analysis, we analyze the queries in 15 popular datasets, and observe an uncontrolled mixing of query types neither adequate for evaluating a system's execution accuracy nor for evaluating interpretation capabilities. Our framework and analysis of queries shifts the perspective from fixing ambiguity to embracing cooperation in resolving queries. This reflection enables more informed design and evaluation for natural language interfaces for tabular data, for which we outline implications and directions for future research.",
+    "published_date": "2025-11-06T17:39:18Z",
+    "updated_date": "2025-11-06T17:39:18Z",
+    "url": "http://arxiv.org/abs/2511.04584v1",
+    "arxiv_id": "2511.04584v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04584v1.pdf",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.DB",
+      "cs.HC"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs_test\\2511.04584v1.pdf"
+  },
+  {
+    "title": "Jr. AI Scientist and Its Risk Report: Autonomous Scientific Exploration from a Baseline Paper",
+    "authors": [],
+    "summary": "Understanding the current capabilities and risks of AI Scientist systems is essential for ensuring trustworthy and sustainable AI-driven scientific progress while preserving the integrity of the academic ecosystem. To this end, we develop Jr. AI Scientist, a state-of-the-art autonomous AI scientist system that mimics the core research workflow of a novice student researcher: Given the baseline paper from the human mentor, it analyzes its limitations, formulates novel hypotheses for improvement, validates them through rigorous experimentation, and writes a paper with the results. Unlike previous approaches that assume full automation or operate on small-scale code, Jr. AI Scientist follows a well-defined research workflow and leverages modern coding agents to handle complex, multi-file implementations, leading to scientifically valuable contributions. For evaluation, we conducted automated assessments using AI Reviewers, author-led evaluations, and submissions to Agents4Science, a venue dedicated to AI-driven scientific contributions. The findings demonstrate that Jr. AI Scientist generates papers receiving higher review scores than existing fully automated systems. Nevertheless, we identify important limitations from both the author evaluation and the Agents4Science reviews, indicating the potential risks of directly applying current AI Scientist systems and key challenges for future research. Finally, we comprehensively report various risks identified during development. We hope these insights will deepen understanding of current progress and risks in AI Scientist development.",
+    "published_date": "2025-11-06T17:37:49Z",
+    "updated_date": "2025-11-06T17:37:49Z",
+    "url": "http://arxiv.org/abs/2511.04583v1",
+    "arxiv_id": "2511.04583v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04583v1.pdf",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs_test\\2511.04583v1.pdf"
+  },
+  {
+    "title": "Integrating Temporal and Structural Context in Graph Transformers for Relational Deep Learning",
+    "authors": [],
+    "summary": "In domains such as healthcare, finance, and e-commerce, the temporal dynamics of relational data emerge from complex interactions-such as those between patients and providers, or users and products across diverse categories. To be broadly useful, models operating on these data must integrate long-range spatial and temporal dependencies across diverse types of entities, while also supporting multiple predictive tasks. However, existing graph models for relational data primarily focus on spatial structure, treating temporal information merely as a filtering constraint to exclude future events rather than a modeling signal, and are typically designed for single-task prediction. To address these gaps, we introduce a temporal subgraph sampler that enhances global context by retrieving nodes beyond the immediate neighborhood to capture temporally relevant relationships. In addition, we propose the Relational Graph Perceiver (RGP), a graph transformer architecture for relational deep learning that leverages a cross-attention-based latent bottleneck to efficiently integrate information from both structural and temporal contexts. This latent bottleneck integrates signals from different node and edge types into a common latent space, enabling the model to build global context across the entire relational system. RGP also incorporates a flexible cross-attention decoder that supports joint learning across tasks with disjoint label spaces within a single model. Experiments on RelBench, SALT, and CTU show that RGP delivers state-of-the-art performance, offering a general and scalable solution for relational deep learning with support for diverse predictive tasks.",
+    "published_date": "2025-11-06T17:08:21Z",
+    "updated_date": "2025-11-06T17:08:21Z",
+    "url": "http://arxiv.org/abs/2511.04557v1",
+    "arxiv_id": "2511.04557v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04557v1.pdf",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "source": "arxiv"
+  },
+  {
+    "title": "Optimizing Sensor Placement in Urban Storm Sewers: A Data-Driven Sparse Sensing Approach",
+    "authors": [],
+    "summary": "Urban surface water flooding, triggered by intense rainfall overwhelming drainage systems, is increasingly frequent and widespread. While flood prediction and monitoring in high spatial-temporal resolution are desired, practical constraints in time, budget, and technology hinder its full implementation. How to monitor urban drainage networks and predict flow conditions under constrained resource is a major challenge. This study presents a data-driven sparse sensing (DSS) framework, integrated with EPA-SWMM, to optimize sensor placement and reconstruct peak flowrates in a stormwater system, using the Woodland Avenue catchment in Duluth, Minnesota, as a case study. We utilized a SWMM model to generate a training dataset of peak flowrate profiles across the stormwater network. Furthermore, we applied DSS - leveraging singular value decomposition for dimensionality reduction and QR factorization for sensor allocation - to identify the optimal monitoring nodes based on the simulated training dataset. We then validated the representativeness of these identified monitoring nodes by comparing the DSS-reconstructed peak flowrate profiles with those obtained from SWMM. Three optimally placed sensors among 77 nodes achieved satisfactory reconstruction performance with Nash-Sutcliffe Efficiency (NSE) values of 0.92-0.95 (25th to 75th percentiles). In addition, the model showed good robustness to uncertainty in measurements. Its robustness to sensor failures is location-dependent and improves with the number of sensors deployed. The framework balances computational efficiency and physical interpretability, enabling high-accuracy flow reconstruction with minimal sensors. This DSS framework can be further integrated with predictive models to realize flood early warning and real-time control under limited sensing and monitoring resource.",
+    "published_date": "2025-11-06T17:08:19Z",
+    "updated_date": "2025-11-06T17:08:19Z",
+    "url": "http://arxiv.org/abs/2511.04556v1",
+    "arxiv_id": "2511.04556v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04556v1.pdf",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CE"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.04556v1.pdf"
+  },
+  {
+    "title": "LLM-as-a-Judge: Toward World Models for Slate Recommendation Systems",
+    "authors": [],
+    "summary": "Modeling user preferences across domains remains a key challenge in slate recommendation (i.e. recommending an ordered sequence of items) research. We investigate how Large Language Models (LLM) can effectively act as world models of user preferences through pairwise reasoning over slates. We conduct an empirical study involving several LLMs on three tasks spanning different datasets. Our results reveal relationships between task performance and properties of the preference function captured by LLMs, hinting towards areas for improvement and highlighting the potential of LLMs as world models in recommender systems.",
+    "published_date": "2025-11-06T16:54:54Z",
+    "updated_date": "2025-11-06T16:54:54Z",
+    "url": "http://arxiv.org/abs/2511.04541v1",
+    "arxiv_id": "2511.04541v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04541v1.pdf",
+    "primary_category": "cs.IR",
+    "categories": [
+      "cs.IR",
+      "cs.AI"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.04541v1.pdf"
+  },
+  {
+    "title": "Are language models aware of the road not taken? Token-level uncertainty and hidden state dynamics",
+    "authors": [],
+    "summary": "When a language model generates text, the selection of individual tokens might lead it down very different reasoning paths, making uncertainty difficult to quantify. In this work, we consider whether reasoning language models represent the alternate paths that they could take during generation. To test this hypothesis, we use hidden activations to control and predict a language model's uncertainty during chain-of-thought reasoning. In our experiments, we find a clear correlation between how uncertain a model is at different tokens, and how easily the model can be steered by controlling its activations. This suggests that activation interventions are most effective when there are alternate paths available to the model -- in other words, when it has not yet committed to a particular final answer. We also find that hidden activations can predict a model's future outcome distribution, demonstrating that models implicitly represent the space of possible paths.",
+    "published_date": "2025-11-06T16:43:25Z",
+    "updated_date": "2025-11-06T16:43:25Z",
+    "url": "http://arxiv.org/abs/2511.04527v1",
+    "arxiv_id": "2511.04527v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04527v1.pdf",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.04527v1.pdf"
+  },
+  {
+    "title": "Alternative Fairness and Accuracy Optimization in Criminal Justice",
+    "authors": [],
+    "summary": "Algorithmic fairness has grown rapidly as a research area, yet key concepts remain unsettled, especially in criminal justice. We review group, individual, and process fairness and map the conditions under which they conflict. We then develop a simple modification to standard group fairness. Rather than exact parity across protected groups, we minimize a weighted error loss while keeping differences in false negative rates within a small tolerance. This makes solutions easier to find, can raise predictive accuracy, and surfaces the ethical choice of error costs. We situate this proposal within three classes of critique: biased and incomplete data, latent affirmative action, and the explosion of subgroup constraints. Finally, we offer a practical framework for deployment in public decision systems built on three pillars: need-based decisions, Transparency and accountability, and narrowly tailored definitions and solutions. Together, these elements link technical design to legitimacy and provide actionable guidance for agencies that use risk assessment and related tools.",
+    "published_date": "2025-11-06T16:24:43Z",
+    "updated_date": "2025-11-06T16:24:43Z",
+    "url": "http://arxiv.org/abs/2511.04505v1",
+    "arxiv_id": "2511.04505v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04505v1.pdf",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CY"
+    ],
+    "source": "arxiv",
+    "pdf_path": "C:\\chatbot\\AI_research_assistant\\data\\pdfs\\2511.04505v1.pdf"
+  },
+  {
+    "title": "RAGalyst: Automated Human-Aligned Agentic Evaluation for Domain-Specific RAG",
+    "authors": [],
+    "summary": "Retrieval-Augmented Generation (RAG) is a critical technique for grounding Large Language Models (LLMs) in factual evidence, yet evaluating RAG systems in specialized, safety-critical domains remains a significant challenge. Existing evaluation frameworks often rely on heuristic-based metrics that fail to capture domain-specific nuances and other works utilize LLM-as-a-Judge approaches that lack validated alignment with human judgment. This paper introduces RAGalyst, an automated, human-aligned agentic framework designed for the rigorous evaluation of domain-specific RAG systems. RAGalyst features an agentic pipeline that generates high-quality, synthetic question-answering (QA) datasets from source documents, incorporating an agentic filtering step to ensure data fidelity. The framework refines two key LLM-as-a-Judge metrics-Answer Correctness and Answerability-using prompt optimization to achieve a strong correlation with human annotations. Applying this framework to evaluate various RAG components across three distinct domains (military operations, cybersecurity, and bridge engineering), we find that performance is highly context-dependent. No single embedding model, LLM, or hyperparameter configuration proves universally optimal. Additionally, we provide an analysis on the most common low Answer Correctness reasons in RAG. These findings highlight the necessity of a systematic evaluation framework like RAGalyst, which empowers practitioners to uncover domain-specific trade-offs and make informed design choices for building reliable and effective RAG systems. RAGalyst is available on our Github.",
+    "published_date": "2025-11-06T16:22:52Z",
+    "updated_date": "2025-11-06T16:22:52Z",
+    "url": "http://arxiv.org/abs/2511.04502v1",
+    "arxiv_id": "2511.04502v1",
+    "pdf_url": "https://arxiv.org/pdf/2511.04502v1.pdf",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "source": "arxiv"
+  }
+]

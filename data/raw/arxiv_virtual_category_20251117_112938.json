@@ -1,0 +1,376 @@
+[
+  {
+    "id": "http://arxiv.org/abs/2511.11563v1",
+    "title": "LARM: A Large Articulated-Object Reconstruction Model",
+    "summary": "Modeling 3D articulated objects with realistic geometry, textures, and kinematics is essential for a wide range of applications. However, existing optimization-based reconstruction methods often require dense multi-view inputs and expensive per-instance optimization, limiting their scalability. Recent feedforward approaches offer faster alternatives but frequently produce coarse geometry, lack texture reconstruction, and rely on brittle, complex multi-stage pipelines. We introduce LARM, a unified feedforward framework that reconstructs 3D articulated objects from sparse-view images by jointly recovering detailed geometry, realistic textures, and accurate joint structures. LARM extends LVSM a recent novel view synthesis (NVS) approach for static 3D objects into the articulated setting by jointly reasoning over camera pose and articulation variation using a transformer-based architecture, enabling scalable and accurate novel view synthesis. In addition, LARM generates auxiliary outputs such as depth maps and part masks to facilitate explicit 3D mesh extraction and joint estimation. Our pipeline eliminates the need for dense supervision and supports high-fidelity reconstruction across diverse object categories. Extensive experiments demonstrate that LARM outperforms state-of-the-art methods in both novel view and state synthesis as well as 3D articulated object reconstruction, generating high-quality meshes that closely adhere to the input images. project page: https://sylviayuan-sy.github.io/larm-site/",
+    "authors": [
+      "Sylvia Yuan",
+      "Ruoxi Shi",
+      "Xinyue Wei",
+      "Xiaoshuai Zhang",
+      "Hao Su",
+      "Minghua Liu"
+    ],
+    "published": "2025-11-14T18:55:27Z",
+    "updated": "2025-11-14T18:55:27Z",
+    "link": "https://arxiv.org/abs/2511.11563v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.11470v1",
+    "title": "Sat2RealCity: Geometry-Aware and Appearance-Controllable 3D Urban Generation from Satellite Imagery",
+    "summary": "Recent advances in generative modeling have substantially enhanced 3D urban generation, enabling applications in digital twins, virtual cities, and large-scale simulations. However, existing methods face two key challenges: (1) the need for large-scale 3D city assets for supervised training, which are difficult and costly to obtain, and (2) reliance on semantic or height maps, which are used exclusively for generating buildings in virtual worlds and lack connection to real-world appearance, limiting the realism and generalizability of generated cities. To address these limitations, we propose Sat2RealCity, a geometry-aware and appearance-controllable framework for 3D urban generation from real-world satellite imagery. Unlike previous city-level generation methods, Sat2RealCity builds generation upon individual building entities, enabling the use of rich priors and pretrained knowledge from 3D object generation while substantially reducing dependence on large-scale 3D city assets. Specifically, (1) we introduce the OSM-based spatial priors strategy to achieve interpretable geometric generation from spatial topology to building instances; (2) we design an appearance-guided controllable modeling mechanism for fine-grained appearance realism and style control; and (3) we construct an MLLM-powered semantic-guided generation pipeline, bridging semantic interpretation and geometric reconstruction. Extensive quantitative and qualitative experiments demonstrate that Sat2RealCity significantly surpasses existing baselines in structural consistency and appearance realism, establishing a strong foundation for real-world aligned 3D urban content creation. The code will be released soon.",
+    "authors": [
+      "Yijie Kang",
+      "Xinliang Wang",
+      "Zhenyu Wu",
+      "Yifeng Shi",
+      "Hailong Zhu"
+    ],
+    "published": "2025-11-14T16:42:03Z",
+    "updated": "2025-11-14T16:42:03Z",
+    "link": "https://arxiv.org/abs/2511.11470v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.11421v1",
+    "title": "BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning",
+    "summary": "Class-Incremental Learning (CIL) aims to continually learn new categories without forgetting previously acquired knowledge. Vision-language models such as CLIP offer strong transferable representations via multi-modal supervision, making them promising for CIL. However, applying CLIP to CIL poses two major challenges: (1) adapting to downstream tasks often requires additional learnable modules, increasing model complexity and susceptibility to forgetting; and (2) while multi-modal representations offer complementary strengths, existing methods have yet to fully realize their potential in effectively integrating visual and textual modalities. To address these issues, we propose BOFA (Bridge-layer Orthogonal Fusion for Adaptation), a novel framework for CIL. BOFA confines all model adaptation exclusively to CLIP's existing cross-modal bridge-layer, thereby adding no extra parameters or inference cost. To prevent forgetting within this layer, it leverages Orthogonal Low-Rank Fusion, a mechanism that constrains parameter updates to a low-rank ``safe subspace\" mathematically constructed to be orthogonal to past task features. This ensures stable knowledge accumulation without data replay. Furthermore, BOFA employs a cross-modal hybrid prototype that synergizes stable textual prototypes with visual counterparts derived from our stably adapted bridge-layer, enhancing classification performance. Extensive experiments on standard benchmarks show that BOFA achieves superior accuracy and efficiency compared to existing methods.",
+    "authors": [
+      "Lan Li",
+      "Tao Hu",
+      "Da-Wei Zhou",
+      "Han-Jia Ye",
+      "De-Chuan Zhan"
+    ],
+    "published": "2025-11-14T15:51:40Z",
+    "updated": "2025-11-14T15:51:40Z",
+    "link": "https://arxiv.org/abs/2511.11421v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.LG",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.11206v1",
+    "title": "Questioning the Stability of Visual Question Answering",
+    "summary": "Visual Language Models (VLMs) have achieved remarkable progress, yet their reliability under small, meaning-preserving input changes remains poorly understood. We present the first large-scale, systematic study of VLM robustness to benign visual and textual perturbations: pixel-level shifts, light geometric transformations, padded rescaling, paraphrasing, and multilingual rewrites that do not alter the underlying semantics of an image-question pair. Across a broad set of models and datasets, we find that modern VLMs are highly sensitive to such minor perturbations: a substantial fraction of samples change their predicted answer under at least one visual or textual modification. We characterize how this instability varies across perturbation types, question categories, and models, revealing that even state-of-the-art systems (e.g., GPT-4o, Gemini 2.0 Flash) frequently fail under shifts as small as a few pixels or harmless rephrasings. We further show that sample-level stability serves as a strong indicator of correctness: stable samples are consistently far more likely to be answered correctly. Leveraging this, we demonstrate that the stability patterns of small, accessible open-source models can be used to predict the correctness of much larger closed-source models with high precision. Our findings expose a fundamental fragility in current VLMs and highlight the need for robustness evaluations that go beyond adversarial perturbations, focusing instead on invariances that models should reliably uphold.",
+    "authors": [
+      "Amir Rosenfeld",
+      "Neta Glazer",
+      "Ethan Fetaya"
+    ],
+    "published": "2025-11-14T12:05:05Z",
+    "updated": "2025-11-14T12:05:05Z",
+    "link": "https://arxiv.org/abs/2511.11206v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.LG",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.11175v1",
+    "title": "Dynamic Gaussian Scene Reconstruction from Unsynchronized Videos",
+    "summary": "Multi-view video reconstruction plays a vital role in computer vision, enabling applications in film production, virtual reality, and motion analysis. While recent advances such as 4D Gaussian Splatting (4DGS) have demonstrated impressive capabilities in dynamic scene reconstruction, they typically rely on the assumption that input video streams are temporally synchronized. However, in real-world scenarios, this assumption often fails due to factors like camera trigger delays or independent recording setups, leading to temporal misalignment across views and reduced reconstruction quality. To address this challenge, a novel temporal alignment strategy is proposed for high-quality 4DGS reconstruction from unsynchronized multi-view videos. Our method features a coarse-to-fine alignment module that estimates and compensates for each camera's time shift. The method first determines a coarse, frame-level offset and then refines it to achieve sub-frame accuracy. This strategy can be integrated as a readily integrable module into existing 4DGS frameworks, enhancing their robustness when handling asynchronous data. Experiments show that our approach effectively processes temporally misaligned videos and significantly enhances baseline methods.",
+    "authors": [
+      "Zhixin Xu",
+      "Hengyu Zhou",
+      "Yuan Liu",
+      "Wenhan Xue",
+      "Hao Pan",
+      "Wenping Wang",
+      "Bin Wang"
+    ],
+    "published": "2025-11-14T11:20:43Z",
+    "updated": "2025-11-14T11:20:43Z",
+    "link": "https://arxiv.org/abs/2511.11175v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.11165v1",
+    "title": "Explainable Deep Convolutional Multi-Type Anomaly Detection",
+    "summary": "Most explainable anomaly detection methods often identify anomalies but lack the capability to differentiate the type of anomaly. Furthermore, they often require the costly training and maintenance of separate models for each object category. The lack of specificity is a significant research gap, as identifying the type of anomaly (e.g., \"Crack\" vs. \"Scratch\") is crucial for accurate diagnosis that facilitates cost-saving operational decisions across diverse application domains. While some recent large-scale Vision-Language Models (VLMs) have begun to address this, they are computationally intensive and memory-heavy, restricting their use in real-time or embedded systems. We propose MultiTypeFCDD, a simple and lightweight convolutional framework designed as a practical alternative for explainable multi-type anomaly detection. MultiTypeFCDD uses only image-level labels to learn and produce multi-channel heatmaps, where each channel is trained to correspond to a specific anomaly type. The model functions as a single, unified framework capable of differentiating anomaly types across multiple object categories, eliminating the need to train and manage separate models for each object category. We evaluated our proposed method on the Real-IAD dataset and it delivers results competitive with state-of-the-art complex models at significantly reduced parametric load and inference times. This makes it a highly practical and viable solution for real-world applications where computational resources are tightly constrained.",
+    "authors": [
+      "Alex George",
+      "Lyudmila Mihaylova",
+      "Sean Anderson"
+    ],
+    "published": "2025-11-14T11:04:34Z",
+    "updated": "2025-11-14T11:04:34Z",
+    "link": "https://arxiv.org/abs/2511.11165v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10974v1",
+    "title": "Preserving Cross-Modal Consistency for CLIP-based Class-Incremental Learning",
+    "summary": "Class-incremental learning (CIL) enables models to continuously learn new categories from sequential tasks without forgetting previously acquired knowledge. While recent advances in vision-language models such as CLIP have demonstrated strong generalization across domains, extending them to continual settings remains challenging. In particular, learning task-specific soft prompts for newly introduced classes often leads to severe classifier bias, as the text prototypes overfit to recent categories when prior data are unavailable. In this paper, we propose DMC, a simple yet effective two-stage framework for CLIP-based CIL that decouples the adaptation of the vision encoder and the optimization of textual soft prompts. Each stage is trained with the other frozen, allowing one modality to act as a stable semantic anchor for the other to preserve cross-modal alignment. Furthermore, current CLIP-based CIL approaches typically store class-wise Gaussian statistics for generative replay, yet they overlook the distributional drift that arises when the vision encoder is updated over time. To address this issue, we introduce DMC-OT, an enhanced version of DMC that incorporates an optimal-transport guided calibration strategy to align memory statistics across evolving encoders, along with a task-specific prompting design that enhances inter-task separability. Extensive experiments on CIFAR-100, Imagenet-R, CUB-200, and UCF-101 demonstrate that both DMC and DMC-OT achieve state-of-the-art performance, with DMC-OT further improving accuracy by an average of 1.80%.",
+    "authors": [
+      "Haoran Chen",
+      "Houze Xu",
+      "Micah Goldblum",
+      "Daoguo Dong",
+      "Zuxuan Wu"
+    ],
+    "published": "2025-11-14T05:36:36Z",
+    "updated": "2025-11-14T05:36:36Z",
+    "link": "https://arxiv.org/abs/2511.10974v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10923v1",
+    "title": "Out-of-Distribution Detection with Positive and Negative Prompt Supervision Using Large Language Models",
+    "summary": "Out-of-distribution (OOD) detection is committed to delineating the classification boundaries between in-distribution (ID) and OOD images. Recent advances in vision-language models (VLMs) have demonstrated remarkable OOD detection performance by integrating both visual and textual modalities. In this context, negative prompts are introduced to emphasize the dissimilarity between image features and prompt content. However, these prompts often include a broad range of non-ID features, which may result in suboptimal outcomes due to the capture of overlapping or misleading information. To address this issue, we propose Positive and Negative Prompt Supervision, which encourages negative prompts to capture inter-class features and transfers this semantic knowledge to the visual modality to enhance OOD detection performance. Our method begins with class-specific positive and negative prompts initialized by large language models (LLMs). These prompts are subsequently optimized, with positive prompts focusing on features within each class, while negative prompts highlight features around category boundaries. Additionally, a graph-based architecture is employed to aggregate semantic-aware supervision from the optimized prompt representations and propagate it to the visual branch, thereby enhancing the performance of the energy-based OOD detector. Extensive experiments on two benchmarks, CIFAR-100 and ImageNet-1K, across eight OOD datasets and five different LLMs, demonstrate that our method outperforms state-of-the-art baselines.",
+    "authors": [
+      "Zhixia He",
+      "Chen Zhao",
+      "Minglai Shao",
+      "Xintao Wu",
+      "Xujiang Zhao",
+      "Dong Li",
+      "Qin Tian",
+      "Linlin Yu"
+    ],
+    "published": "2025-11-14T03:24:09Z",
+    "updated": "2025-11-14T03:24:09Z",
+    "link": "https://arxiv.org/abs/2511.10923v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10892v1",
+    "title": "MCN-CL: Multimodal Cross-Attention Network and Contrastive Learning for Multimodal Emotion Recognition",
+    "summary": "Multimodal emotion recognition plays a key role in many domains, including mental health monitoring, educational interaction, and human-computer interaction. However, existing methods often face three major challenges: unbalanced category distribution, the complexity of dynamic facial action unit time modeling, and the difficulty of feature fusion due to modal heterogeneity. With the explosive growth of multimodal data in social media scenarios, the need for building an efficient cross-modal fusion framework for emotion recognition is becoming increasingly urgent. To this end, this paper proposes Multimodal Cross-Attention Network and Contrastive Learning (MCN-CL) for multimodal emotion recognition. It uses a triple query mechanism and hard negative mining strategy to remove feature redundancy while preserving important emotional cues, effectively addressing the issues of modal heterogeneity and category imbalance. Experiment results on the IEMOCAP and MELD datasets show that our proposed method outperforms state-of-the-art approaches, with Weighted F1 scores improving by 3.42% and 5.73%, respectively.",
+    "authors": [
+      "Feng Li",
+      "Ke Wu",
+      "Yongwei Li"
+    ],
+    "published": "2025-11-14T02:13:31Z",
+    "updated": "2025-11-14T02:13:31Z",
+    "link": "https://arxiv.org/abs/2511.10892v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.AI",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10547v1",
+    "title": "Benchmarking Diversity in Image Generation via Attribute-Conditional Human Evaluation",
+    "summary": "Despite advances in generation quality, current text-to-image (T2I) models often lack diversity, generating homogeneous outputs. This work introduces a framework to address the need for robust diversity evaluation in T2I models. Our framework systematically assesses diversity by evaluating individual concepts and their relevant factors of variation. Key contributions include: (1) a novel human evaluation template for nuanced diversity assessment; (2) a curated prompt set covering diverse concepts with their identified factors of variation (e.g. prompt: An image of an apple, factor of variation: color); and (3) a methodology for comparing models in terms of human annotations via binomial tests.   Furthermore, we rigorously compare various image embeddings for diversity measurement. Notably, our principled approach enables ranking of T2I models by diversity, identifying categories where they particularly struggle. This research offers a robust methodology and insights, paving the way for improvements in T2I model diversity and metric development.",
+    "authors": [
+      "Isabela Albuquerque",
+      "Ira Ktena",
+      "Olivia Wiles",
+      "Ivana Kajić",
+      "Amal Rannen-Triki",
+      "Cristina Vasconcelos",
+      "Aida Nematzadeh"
+    ],
+    "published": "2025-11-13T17:48:38Z",
+    "updated": "2025-11-13T17:48:38Z",
+    "link": "https://arxiv.org/abs/2511.10547v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.LG",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10334v1",
+    "title": "Learning to Tell Apart: Weakly Supervised Video Anomaly Detection via Disentangled Semantic Alignment",
+    "summary": "Recent advancements in weakly-supervised video anomaly detection have achieved remarkable performance by applying the multiple instance learning paradigm based on multimodal foundation models such as CLIP to highlight anomalous instances and classify categories. However, their objectives may tend to detect the most salient response segments, while neglecting to mine diverse normal patterns separated from anomalies, and are prone to category confusion due to similar appearance, leading to unsatisfactory fine-grained classification results. Therefore, we propose a novel Disentangled Semantic Alignment Network (DSANet) to explicitly separate abnormal and normal features from coarse-grained and fine-grained aspects, enhancing the distinguishability. Specifically, at the coarse-grained level, we introduce a self-guided normality modeling branch that reconstructs input video features under the guidance of learned normal prototypes, encouraging the model to exploit normality cues inherent in the video, thereby improving the temporal separation of normal patterns and anomalous events. At the fine-grained level, we present a decoupled contrastive semantic alignment mechanism, which first temporally decomposes each video into event-centric and background-centric components using frame-level anomaly scores and then applies visual-language contrastive learning to enhance class-discriminative representations. Comprehensive experiments on two standard benchmarks, namely XD-Violence and UCF-Crime, demonstrate that DSANet outperforms existing state-of-the-art methods.",
+    "authors": [
+      "Wenti Yin",
+      "Huaxin Zhang",
+      "Xiang Wang",
+      "Yuqing Lu",
+      "Yicheng Zhang",
+      "Bingquan Gong",
+      "Jialong Zuo",
+      "Li Yu",
+      "Changxin Gao",
+      "Nong Sang"
+    ],
+    "published": "2025-11-13T14:06:48Z",
+    "updated": "2025-11-13T14:06:48Z",
+    "link": "https://arxiv.org/abs/2511.10334v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10308v1",
+    "title": "Revisiting Evaluation of Deep Neural Networks for Pedestrian Detection",
+    "summary": "Reliable pedestrian detection represents a crucial step towards automated driving systems. However, the current performance benchmarks exhibit weaknesses. The currently applied metrics for various subsets of a validation dataset prohibit a realistic performance evaluation of a DNN for pedestrian detection. As image segmentation supplies fine-grained information about a street scene, it can serve as a starting point to automatically distinguish between different types of errors during the evaluation of a pedestrian detector. In this work, eight different error categories for pedestrian detection are proposed and new metrics are proposed for performance comparison along these error categories. We use the new metrics to compare various backbones for a simplified version of the APD, and show a more fine-grained and robust way to compare models with each other especially in terms of safety-critical performance. We achieve SOTA on CityPersons-reasonable (without extra training data) by using a rather simple architecture.",
+    "authors": [
+      "Patrick Feifel",
+      "Benedikt Franke",
+      "Frank Bonarens",
+      "Frank Köster",
+      "Arne Raulf",
+      "Friedhelm Schwenker"
+    ],
+    "published": "2025-11-13T13:45:53Z",
+    "updated": "2025-11-13T13:45:53Z",
+    "link": "https://arxiv.org/abs/2511.10308v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.LG",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10260v1",
+    "title": "H3Former: Hypergraph-based Semantic-Aware Aggregation via Hyperbolic Hierarchical Contrastive Loss for Fine-Grained Visual Classification",
+    "summary": "Fine-Grained Visual Classification (FGVC) remains a challenging task due to subtle inter-class differences and large intra-class variations. Existing approaches typically rely on feature-selection mechanisms or region-proposal strategies to localize discriminative regions for semantic analysis. However, these methods often fail to capture discriminative cues comprehensively while introducing substantial category-agnostic redundancy. To address these limitations, we propose H3Former, a novel token-to-region framework that leverages high-order semantic relations to aggregate local fine-grained representations with structured region-level modeling. Specifically, we propose the Semantic-Aware Aggregation Module (SAAM), which exploits multi-scale contextual cues to dynamically construct a weighted hypergraph among tokens. By applying hypergraph convolution, SAAM captures high-order semantic dependencies and progressively aggregates token features into compact region-level representations. Furthermore, we introduce the Hyperbolic Hierarchical Contrastive Loss (HHCL), which enforces hierarchical semantic constraints in a non-Euclidean embedding space. The HHCL enhances inter-class separability and intra-class consistency while preserving the intrinsic hierarchical relationships among fine-grained categories. Comprehensive experiments conducted on four standard FGVC benchmarks validate the superiority of our H3Former framework.",
+    "authors": [
+      "Yongji Zhang",
+      "Siqi Li",
+      "Kuiyang Huang",
+      "Yue Gao",
+      "Yu Jiang"
+    ],
+    "published": "2025-11-13T12:49:10Z",
+    "updated": "2025-11-13T12:49:10Z",
+    "link": "https://arxiv.org/abs/2511.10260v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.AI",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10076v1",
+    "title": "Mitigating Error Accumulation in Co-Speech Motion Generation via Global Rotation Diffusion and Multi-Level Constraints",
+    "summary": "Reliable co-speech motion generation requires precise motion representation and consistent structural priors across all joints. Existing generative methods typically operate on local joint rotations, which are defined hierarchically based on the skeleton structure. This leads to cumulative errors during generation, manifesting as unstable and implausible motions at end-effectors. In this work, we propose GlobalDiff, a diffusion-based framework that operates directly in the space of global joint rotations for the first time, fundamentally decoupling each joint's prediction from upstream dependencies and alleviating hierarchical error accumulation. To compensate for the absence of structural priors in global rotation space, we introduce a multi-level constraint scheme. Specifically, a joint structure constraint introduces virtual anchor points around each joint to better capture fine-grained orientation. A skeleton structure constraint enforces angular consistency across bones to maintain structural integrity. A temporal structure constraint utilizes a multi-scale variational encoder to align the generated motion with ground-truth temporal patterns. These constraints jointly regularize the global diffusion process and reinforce structural awareness. Extensive evaluations on standard co-speech benchmarks show that GlobalDiff generates smooth and accurate motions, improving the performance by 46.0 % compared to the current SOTA under multiple speaker identities.",
+    "authors": [
+      "Xiangyue Zhang",
+      "Jianfang Li",
+      "Jianqiang Ren",
+      "Jiaxu Zhang"
+    ],
+    "published": "2025-11-13T08:30:35Z",
+    "updated": "2025-11-13T08:30:35Z",
+    "link": "https://arxiv.org/abs/2511.10076v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.10020v1",
+    "title": "Anomagic: Crossmodal Prompt-driven Zero-shot Anomaly Generation",
+    "summary": "We propose Anomagic, a zero-shot anomaly generation method that produces semantically coherent anomalies without requiring any exemplar anomalies. By unifying both visual and textual cues through a crossmodal prompt encoding scheme, Anomagic leverages rich contextual information to steer an inpainting-based generation pipeline. A subsequent contrastive refinement strategy enforces precise alignment between synthesized anomalies and their masks, thereby bolstering downstream anomaly detection accuracy. To facilitate training, we introduce AnomVerse, a collection of 12,987 anomaly-mask-caption triplets assembled from 13 publicly available datasets, where captions are automatically generated by multimodal large language models using structured visual prompts and template-based textual hints. Extensive experiments demonstrate that Anomagic trained on AnomVerse can synthesize more realistic and varied anomalies than prior methods, yielding superior improvements in downstream anomaly detection. Furthermore, Anomagic can generate anomalies for any normal-category image using user-defined prompts, establishing a versatile foundation model for anomaly generation.",
+    "authors": [
+      "Yuxin Jiang",
+      "Wei Luo",
+      "Hui Zhang",
+      "Qiyu Chen",
+      "Haiming Yao",
+      "Weiming Shen",
+      "Yunkang Cao"
+    ],
+    "published": "2025-11-13T06:49:32Z",
+    "updated": "2025-11-13T06:49:32Z",
+    "link": "https://arxiv.org/abs/2511.10020v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.AI",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  }
+]

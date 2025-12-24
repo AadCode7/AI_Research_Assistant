@@ -1,0 +1,277 @@
+[
+  {
+    "id": "http://arxiv.org/abs/2511.04680v1",
+    "title": "Carousel: A High-Resolution Dataset for Multi-Target Automatic Image   Cropping",
+    "summary": "Automatic image cropping is a method for maximizing the human-perceived quality of cropped regions in photographs. Although several works have proposed techniques for producing singular crops, little work has addressed the problem of producing multiple, distinct crops with aesthetic appeal. In this paper, we motivate the problem with a discussion on modern social media applications, introduce a dataset of 277 relevant images and human labels, and evaluate the efficacy of several single-crop models with an image partitioning algorithm as a pre-processing step. The dataset is available at https://github.com/RafeLoya/carousel.",
+    "authors": [
+      "Rafe Loya",
+      "Andrew Hamara",
+      "Benjamin Estell",
+      "Benjamin Kilpatrick",
+      "Andrew C. Freeman"
+    ],
+    "published": "2025-11-06T18:59:52Z",
+    "updated": "2025-11-06T18:59:52Z",
+    "link": "http://arxiv.org/abs/2511.04680v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04679v1",
+    "title": "GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human   and Object Interaction",
+    "summary": "Humanoid robots are expected to operate in human-centered environments where safe and natural physical interaction is essential. However, most recent reinforcement learning (RL) policies emphasize rigid tracking and suppress external forces. Existing impedance-augmented approaches are typically restricted to base or end-effector control and focus on resisting extreme forces rather than enabling compliance. We introduce GentleHumanoid, a framework that integrates impedance control into a whole-body motion tracking policy to achieve upper-body compliance. At its core is a unified spring-based formulation that models both resistive contacts (restoring forces when pressing against surfaces) and guiding contacts (pushes or pulls sampled from human motion data). This formulation ensures kinematically consistent forces across the shoulder, elbow, and wrist, while exposing the policy to diverse interaction scenarios. Safety is further supported through task-adjustable force thresholds. We evaluate our approach in both simulation and on the Unitree G1 humanoid across tasks requiring different levels of compliance, including gentle hugging, sit-to-stand assistance, and safe object manipulation. Compared to baselines, our policy consistently reduces peak contact forces while maintaining task success, resulting in smoother and more natural interactions. These results highlight a step toward humanoid robots that can safely and effectively collaborate with humans and handle objects in real-world environments.",
+    "authors": [
+      "Qingzhou Lu",
+      "Yao Feng",
+      "Baiyu Shi",
+      "Michael Piseno",
+      "Zhenan Bao",
+      "C. Karen Liu"
+    ],
+    "published": "2025-11-06T18:59:33Z",
+    "updated": "2025-11-06T18:59:33Z",
+    "link": "http://arxiv.org/abs/2511.04679v1",
+    "categories": [
+      {
+        "term": "cs.RO",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.HC",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04678v1",
+    "title": "Tracking and Understanding Object Transformations",
+    "summary": "Real-world objects frequently undergo state transformations. From an apple being cut into pieces to a butterfly emerging from its cocoon, tracking through these changes is important for understanding real-world objects and dynamics. However, existing methods often lose track of the target object after transformation, due to significant changes in object appearance. To address this limitation, we introduce the task of Track Any State: tracking objects through transformations while detecting and describing state changes, accompanied by a new benchmark dataset, VOST-TAS. To tackle this problem, we present TubeletGraph, a zero-shot system that recovers missing objects after transformation and maps out how object states are evolving over time. TubeletGraph first identifies potentially overlooked tracks, and determines whether they should be integrated based on semantic and proximity priors. Then, it reasons about the added tracks and generates a state graph describing each observed transformation. TubeletGraph achieves state-of-the-art tracking performance under transformations, while demonstrating deeper understanding of object transformations and promising capabilities in temporal grounding and semantic reasoning for complex object transformations. Code, additional results, and the benchmark dataset are available at https://tubelet-graph.github.io.",
+    "authors": [
+      "Yihong Sun",
+      "Xinyu Yang",
+      "Jennifer J. Sun",
+      "Bharath Hariharan"
+    ],
+    "published": "2025-11-06T18:59:30Z",
+    "updated": "2025-11-06T18:59:30Z",
+    "link": "http://arxiv.org/abs/2511.04678v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04677v1",
+    "title": "Scalable and Efficient Intra- and Inter-node Interconnection Networks   for Post-Exascale Supercomputers and Data centers",
+    "summary": "The rapid growth of data-intensive applications such as generative AI, scientific simulations, and large-scale analytics is driving modern supercomputers and data centers toward increasingly heterogeneous and tightly integrated architectures. These systems combine powerful CPUs and accelerators with emerging high-bandwidth memory and storage technologies to reduce data movement and improve computational efficiency. However, as the number of accelerators per node increases, communication bottlenecks emerge both within and between nodes, particularly when network resources are shared among heterogeneous components.",
+    "authors": [
+      "Joaquin Tarraga-Moreno",
+      "Daniel Barley",
+      "Francisco J. Andujar Munoz",
+      "Jesus Escudero-Sahuquillo",
+      "Holger Froning",
+      "Pedro Javier Garcia",
+      "Francisco J. Quiles",
+      "Jose Duato"
+    ],
+    "published": "2025-11-06T18:59:04Z",
+    "updated": "2025-11-06T18:59:04Z",
+    "link": "http://arxiv.org/abs/2511.04677v1",
+    "categories": [
+      {
+        "term": "cs.AR",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04676v1",
+    "title": "KGB-evolution: a relativistic $N$-body code for kinetic gravity braiding   models",
+    "summary": "We present KGB-evolution, a relativistic $N$-body simulation code that extends the $k$-evolution code by incorporating an effective field theory parameterization of kinetic gravity braiding, while also including the $k$-essence model as a limiting case. As a first step, we implement the linearized dark energy stress-energy tensor and scalar field equations, providing the groundwork for a future full Horndeski theory extension. We validate KGB-evolution by comparing its power spectra against linear predictions from hi$\\_$class, finding excellent agreement on large scales at low redshifts and over all scales at high redshifts. We demonstrate that nonlinear growth of matter and metric perturbations on small scales drives the linearized dark energy field into a nonlinear clustering regime, which in turn feeds back on the growth of cosmic structure. In contrast to the $k$-essence limit, a nonzero braiding considerably amplifies this backreaction, producing a significantly stronger alteration of structure formation in the kinetic gravity braiding model.",
+    "authors": [
+      "Ahmad Nouri-Zonoz",
+      "Farbod Hassani",
+      "Emilio Bellini",
+      "Martin Kunz"
+    ],
+    "published": "2025-11-06T18:58:15Z",
+    "updated": "2025-11-06T18:58:15Z",
+    "link": "http://arxiv.org/abs/2511.04676v1",
+    "categories": [
+      {
+        "term": "astro-ph.CO",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "gr-qc",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "physics.comp-ph",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04675v1",
+    "title": "InfinityStar: Unified Spacetime AutoRegressive Modeling for Visual   Generation",
+    "summary": "We introduce InfinityStar, a unified spacetime autoregressive framework for high-resolution image and dynamic video synthesis. Building on the recent success of autoregressive modeling in both vision and language, our purely discrete approach jointly captures spatial and temporal dependencies within a single architecture. This unified design naturally supports a variety of generation tasks such as text-to-image, text-to-video, image-to-video, and long interactive video synthesis via straightforward temporal autoregression. Extensive experiments demonstrate that InfinityStar scores 83.74 on VBench, outperforming all autoregressive models by large margins, even surpassing some diffusion competitors like HunyuanVideo. Without extra optimizations, our model generates a 5s, 720p video approximately 10x faster than leading diffusion-based methods. To our knowledge, InfinityStar is the first discrete autoregressive video generator capable of producing industrial level 720p videos. We release all code and models to foster further research in efficient, high-quality video generation.",
+    "authors": [
+      "Jinlai Liu",
+      "Jian Han",
+      "Bin Yan",
+      "Hui Wu",
+      "Fengda Zhu",
+      "Xing Wang",
+      "Yi Jiang",
+      "Bingyue Peng",
+      "Zehuan Yuan"
+    ],
+    "published": "2025-11-06T18:58:03Z",
+    "updated": "2025-11-06T18:58:03Z",
+    "link": "http://arxiv.org/abs/2511.04675v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04671v1",
+    "title": "X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human   Demonstrations",
+    "summary": "Human videos can be recorded quickly and at scale, making them an appealing source of training data for robot learning. However, humans and robots differ fundamentally in embodiment, resulting in mismatched action execution. Direct kinematic retargeting of human hand motion can therefore produce actions that are physically infeasible for robots. Despite these low-level differences, human demonstrations provide valuable motion cues about how to manipulate and interact with objects. Our key idea is to exploit the forward diffusion process: as noise is added to actions, low-level execution differences fade while high-level task guidance is preserved. We present X-Diffusion, a principled framework for training diffusion policies that maximally leverages human data without learning dynamically infeasible motions. X-Diffusion first trains a classifier to predict whether a noisy action is executed by a human or robot. Then, a human action is incorporated into policy training only after adding sufficient noise such that the classifier cannot discern its embodiment. Actions consistent with robot execution supervise fine-grained denoising at low noise levels, while mismatched human actions provide only coarse guidance at higher noise levels. Our experiments show that naive co-training under execution mismatches degrades policy performance, while X-Diffusion consistently improves it. Across five manipulation tasks, X-Diffusion achieves a 16% higher average success rate than the best baseline. The project website is available at https://portal-cornell.github.io/X-Diffusion/.",
+    "authors": [
+      "Maximus A. Pace",
+      "Prithwish Dan",
+      "Chuanruo Ning",
+      "Atiksh Bhardwaj",
+      "Audrey Du",
+      "Edward W. Duan",
+      "Wei-Chiu Ma",
+      "Kushal Kedia"
+    ],
+    "published": "2025-11-06T18:56:30Z",
+    "updated": "2025-11-06T18:56:30Z",
+    "link": "http://arxiv.org/abs/2511.04671v1",
+    "categories": [
+      {
+        "term": "cs.RO",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.AI",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04670v1",
+    "title": "Cambrian-S: Towards Spatial Supersensing in Video",
+    "summary": "We argue that progress in true multimodal intelligence calls for a shift from reactive, task-driven systems and brute-force long context towards a broader paradigm of supersensing. We frame spatial supersensing as four stages beyond linguistic-only understanding: semantic perception (naming what is seen), streaming event cognition (maintaining memory across continuous experiences), implicit 3D spatial cognition (inferring the world behind pixels), and predictive world modeling (creating internal models that filter and organize information). Current benchmarks largely test only the early stages, offering narrow coverage of spatial cognition and rarely challenging models in ways that require true world modeling. To drive progress in spatial supersensing, we present VSI-SUPER, a two-part benchmark: VSR (long-horizon visual spatial recall) and VSC (continual visual spatial counting). These tasks require arbitrarily long video inputs yet are resistant to brute-force context expansion. We then test data scaling limits by curating VSI-590K and training Cambrian-S, achieving +30% absolute improvement on VSI-Bench without sacrificing general capabilities. Yet performance on VSI-SUPER remains limited, indicating that scale alone is insufficient for spatial supersensing. We propose predictive sensing as a path forward, presenting a proof-of-concept in which a self-supervised next-latent-frame predictor leverages surprise (prediction error) to drive memory and event segmentation. On VSI-SUPER, this approach substantially outperforms leading proprietary baselines, showing that spatial supersensing requires models that not only see but also anticipate, select, and organize experience.",
+    "authors": [
+      "Shusheng Yang",
+      "Jihan Yang",
+      "Pinzhi Huang",
+      "Ellis Brown",
+      "Zihao Yang",
+      "Yue Yu",
+      "Shengbang Tong",
+      "Zihan Zheng",
+      "Yifan Xu",
+      "Muhan Wang",
+      "Daohan Lu",
+      "Rob Fergus",
+      "Yann LeCun",
+      "Li Fei-Fei",
+      "Saining Xie"
+    ],
+    "published": "2025-11-06T18:55:17Z",
+    "updated": "2025-11-06T18:55:17Z",
+    "link": "http://arxiv.org/abs/2511.04670v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04669v1",
+    "title": "Quantum Search With Generalized Wildcards",
+    "summary": "In the search with wildcards problem [Ambainis, Montanaro, Quantum Inf.~Comput.'14], one's goal is to learn an unknown bit-string $x \\in \\{-1,1\\}^n$. An algorithm may, at unit cost, test equality of any subset of the hidden string with a string of its choice. Ambainis and Montanaro showed a quantum algorithm of cost $O(\\sqrt{n} \\log n)$ and a near-matching lower bound of $\\Omega(\\sqrt{n})$. Belovs [Comput.~Comp.'15] subsequently showed a tight $O(\\sqrt{n})$ upper bound.   We consider a natural generalization of this problem, parametrized by a subset $\\cal{Q} \\subseteq 2^{[n]}$, where an algorithm may test whether $x_S = b$ for an arbitrary $S \\in \\cal{Q}$ and $b \\in \\{-1,1\\}^S$ of its choice, at unit cost. We show near-tight bounds when $\\cal{Q}$ is any of the following collections: bounded-size sets, contiguous blocks, prefixes, and only the full set.   All of these results are derived using a framework that we develop. Using symmetries of the task at hand we show that the quantum query complexity of learning $x$ is characterized, up to a constant factor, by an optimization program, which is succinctly described as follows: `maximize over all odd functions $f : \\{-1,1\\}^n \\to \\mathbb{R}$ the ratio of the maximum value of $f$ to the maximum (over $T \\in \\cal{Q}$) standard deviation of $f$ on a subcube whose free variables are exactly $T$.'   To the best of our knowledge, ours is the first work to use the primal version of the negative-weight adversary bound (which is a maximization program typically used to show lower bounds) to show new quantum query upper bounds without explicitly resorting to SDP duality.",
+    "authors": [
+      "Arjan Cornelissen",
+      "Nikhil S. Mande",
+      "Subhasree Patro",
+      "Nithish Raja",
+      "Swagato Sanyal"
+    ],
+    "published": "2025-11-06T18:55:05Z",
+    "updated": "2025-11-06T18:55:05Z",
+    "link": "http://arxiv.org/abs/2511.04669v1",
+    "categories": [
+      {
+        "term": "quant-ph",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      },
+      {
+        "term": "cs.CC",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "http://arxiv.org/abs/2511.04668v1",
+    "title": "SIMS-V: Simulated Instruction-Tuning for Spatial Video Understanding",
+    "summary": "Despite impressive high-level video comprehension, multimodal language models struggle with spatial reasoning across time and space. While current spatial training approaches rely on real-world video data, obtaining diverse footage with precise spatial annotations remains a bottleneck. To alleviate this bottleneck, we present SIMS-V -- a systematic data-generation framework that leverages the privileged information of 3D simulators to create spatially-rich video training data for multimodal language models. Using this framework, we investigate which properties of simulated data drive effective real-world transfer through systematic ablations of question types, mixes, and scales. We identify a minimal set of three question categories (metric measurement, perspective-dependent reasoning, and temporal tracking) that prove most effective for developing transferable spatial intelligence, outperforming comprehensive coverage despite using fewer question types. These insights enable highly efficient training: our 7B-parameter video LLM fine-tuned on just 25K simulated examples outperforms the larger 72B baseline and achieves competitive performance with proprietary models on rigorous real-world spatial reasoning benchmarks. Our approach demonstrates robust generalization, maintaining performance on general video understanding while showing substantial improvements on embodied and real-world spatial tasks.",
+    "authors": [
+      "Ellis Brown",
+      "Arijit Ray",
+      "Ranjay Krishna",
+      "Ross Girshick",
+      "Rob Fergus",
+      "Saining Xie"
+    ],
+    "published": "2025-11-06T18:53:31Z",
+    "updated": "2025-11-06T18:53:31Z",
+    "link": "http://arxiv.org/abs/2511.04668v1",
+    "categories": [
+      {
+        "term": "cs.CV",
+        "scheme": "http://arxiv.org/schemas/atom",
+        "label": null
+      }
+    ]
+  }
+]
